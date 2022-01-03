@@ -1,7 +1,9 @@
-# Servers
+# Features
 
-# Channels within servers
+## Servers
 
-# Live Chat
+## Channels within servers
 
-# Direct Messaging via private servers
+## Live Chat
+
+## Direct Messaging via private servers
