@@ -58,8 +58,27 @@
 
 ## Channels
 ### Create a channel
+* As a logged in user and creator or admin of a server, I want to be able to create a new channel.
+    * While on server page of the site:
+        * I can add a channel by pressing a button in the server menu
+            * So I can create a channel for server members to communicate in an organized way
 ### View a channel
+* As a logged in user and member of the server, I want to be able to view a channel.
+    * While on server page of the site:
+        * I can click on a channel to view the live chat feed of that channel
+            * So I can keep in touch and communicate with other server members
 ### Edit a channel
+* As a logged in user and creator or admin of a server, I want to be able to edit a channel.
+    * While on server page of the site:
+        * I can add a edit by pressing a button in the channel navigation bar
+            * So I can edit a channel to better suit the needs of the server members
 ### Delete a channel
-
+* As a logged in user and creator or admin of a server, I want to be able to delete a channel.
+    * While on edit page of the channel:
+        * I can delete a channel by pressing a button on the channel edit page
+            * So I can delete a channel that is no longer required by the server
 ## Direct Messages
+### Create a message
+### View a message
+### Edit a message
+### Delete a message
