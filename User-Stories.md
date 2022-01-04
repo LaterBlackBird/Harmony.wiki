@@ -40,7 +40,7 @@
 ### Join a server
 * As a logged in user, I want to be able to join an existing server.
     * While on any page of the site:
-        * I can receive an invite to join a private server
+        * I can be added to a private server
              * So I can join my peers in discussion about our shared interests
     * While on the Explore Servers page of the site:
         * I can view all the public servers available to join
@@ -59,17 +59,17 @@
 ## Channels
 ### Create a channel
 * As a logged in user and creator or admin of a server, I want to be able to create a new channel.
-    * While on server page of the site:
+    * While on a server page of the site:
         * I can add a channel by pressing a button in the server menu
             * So I can create a channel for server members to communicate in an organized way
 ### View a channel
 * As a logged in user and member of the server, I want to be able to view a channel.
-    * While on server page of the site:
+    * While on a server page of the site:
         * I can click on a channel to view the live chat feed of that channel
             * So I can keep in touch and communicate with other server members
 ### Edit a channel
 * As a logged in user and creator or admin of a server, I want to be able to edit a channel.
-    * While on server page of the site:
+    * While on a server page of the site:
         * I can add a edit by pressing a button in the channel navigation bar
             * So I can edit a channel to better suit the needs of the server members
 ### Delete a channel
@@ -107,7 +107,7 @@
         * I can create a message to a user by filling out the form and pressing send
             * So I can begin a direct private conversation
     * While on a server page:
-        * I can click on a user to then create a message to send to them
+        * I can click on a username to then create a message to send to that user
             * So I can begin a direct private conversation
 ### View a direct message
 * As a logged in user, I want to be able to view a direct message from a user
