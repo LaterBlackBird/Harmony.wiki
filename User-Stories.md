@@ -77,8 +77,53 @@
     * While on edit page of the channel:
         * I can delete a channel by pressing a button on the channel edit page
             * So I can delete a channel that is no longer required by the server
-## Direct Messages
+
+## Live Messages
 ### Create a message
+* As a logged in user and member of a server, I want to be able to add a message to the live chat
+    * While on the live chat page of a channel:
+        * I can add a message to the chat by filling out the form and pressing send
+            * So I can add to the conversations in a meaningful way
 ### View a message
+* As a logged in user and member of a server, I want to be able to view a message to the live chat instantly
+    * While on the live chat page of a channel:
+        * I can see messages appear in the feed instantly
+            * So I always see the most current conversation to craft better responses
 ### Edit a message
+* As a logged in user and member of a server, I want to be able to edit a message to the live chat
+    * While on the live chat page of a channel:
+        * I can edit my message in the chat by pressing the edit icon
+            * So I can change the message to better represent what I wanted to say
 ### Delete a message
+* As a logged in user and member of a server, I want to be able to delete a message to the live chat
+    * While on the live chat page of a channel:
+        * I can delete my message to the chat by pressing the delete icon
+            * So I can remove the message if it no longer represents my opinion
+
+## Direct Messages
+### Create a direct message
+* As a logged in user, I want to be able to add a direct message to a user
+    * While on the home page:
+        * I can create a message to a user by filling out the form and pressing send
+            * So I can begin a direct private conversation
+    * While on a server page:
+        * I can click on a user to then create a message to send to them
+            * So I can begin a direct private conversation
+### View a direct message
+* As a logged in user, I want to be able to view a direct message from a user
+    * While on the home page:
+        * I can click on a direct message to view the feed
+            * So I always see the new message sent to me
+### Edit a direct message
+* As a logged in user, I want to be able to edit a direct message to a user
+    * While on the direct message page:
+        * I can edit my message in the user by pressing the edit icon
+            * So I can change the message to better represent what I wanted to say
+### Delete a direct message
+* As a logged in user, I want to be able to delete a direct message to a user
+    * While on the direct message page:
+        * I can delete my message to the user by pressing the delete icon
+            * So I can remove the message if it no longer represents my opinion
+    * While on the direct message page:
+        * I can delete a conversation to a user by pressing the delete icon in the direct messages navigation bar
+            * So I can conveniently remove a conversation I no longer need to keep available
