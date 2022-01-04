@@ -32,9 +32,34 @@
             * So that I can easily log out to keep my information secure.
 
 ## Servers
-
+### Create a server
+* As a logged in user, I want to be able to create a new server.
+    * While on any page of the site:
+        * I can add a server by pressing a button on the server navigation bar
+            * So I can create a server for like minded individuals to share and discuss topics
+### Join a server
+* As a logged in user, I want to be able to join an existing server.
+    * While on any page of the site:
+        * I can receive an invite to join a private server
+             * So I can join my peers in discussion about our shared interests
+    * While on the Explore Servers page of the site:
+        * I can view all the public servers available to join
+             * So I can find like minded individuals to share and communicate with
+### Edit a server
+* As a logged in user, I want to be able to edit one of my created servers.
+    * While on the servers page:
+        * I can access the edit server option in the menu
+             * So I can change the server to better suit my vision for it
+### Delete a server
+* As a logged in user, I want to be able to delete one of my created servers.
+    * While on the servers edit page:
+        * I can access the delete server button
+            * So I can remove the server when it no longer is wanted
 
 ## Channels
-
+### Create a channel
+### View a channel
+### Edit a channel
+### Delete a channel
 
 ## Direct Messages
