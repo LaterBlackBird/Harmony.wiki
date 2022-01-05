@@ -16,6 +16,17 @@
 | server_name  | varchar  |
 | server_image  | varchar  |
 
+## `Servers Members`
+| Data field | Data type |
+|---	|---	|
+|userId   	|  int 	|
+|  serverId 	|  int 	|
+
+## `Servers Admin`
+| Data field | Data type |
+|---	|---	|
+|  userId 	|   int	|
+|  serverId 	|   int	|
 
 
 ## `Channels`
