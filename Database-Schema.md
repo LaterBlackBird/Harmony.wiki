@@ -34,8 +34,39 @@
 * serverId references Servers id
 
 ## `Channels`
+| Data field  	|  Data type 	|  Details	|
+|---	|---	|---	|
+|   id	|  int 	|  not null, primary key 	|
+|   channel_name	|   varchar	|   not null	|
+|   serverId	|   int	|  not null 	|
+* serverId references Servers id
 
+## `Messages`
+| Data field  	|  Data type 	|  Details	|
+|---	|---	|---	|
+|   id	|  int 	|  not null, primary key 	|
+|   content	|   varchar	|   not null	|
+|   userId	|   int	|   not null	|
+|   channelId	|   int	|   not null	|
+* userId references Users id
+* channelId references Channels id
+
+## `Conversations`
+| Data field  	|  Data type 	|  Details	|
+|---	|---	|---	|
+|   id	|  int 	|  not null, primary key 	|
+|   toUserId	|   int	|   not null	|
+|   fromUserId	|   int	|   not null	|
+* toUserId references Users id
+* fromUserId references Users id
 
 ## `Direct Messages`
-
+| Data field  	|  Data type 	|  Details	|
+|---	|---	|---	|
+|   id	|  int 	|  not null, primary key 	|
+|   content	|   varchar	|   not null	|
+|   userId	|   int	|   not null	|
+|   conversationId	|   int	|   not null	|
+* userId references Users id
+* conversationId references Conversations id
 
