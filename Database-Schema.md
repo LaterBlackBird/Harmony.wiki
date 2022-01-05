@@ -1,7 +1,6 @@
 # Database Schema
 
 ## `Users`
-|||
 |---	|---	|
 | id | int |
 | full_name | varchar |
