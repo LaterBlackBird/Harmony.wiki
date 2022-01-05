@@ -1,6 +1,7 @@
 # Database Schema
 
 ## `Users`
+| Data field | Data type |
 |---	|---	|
 | id | int |
 | full_name | varchar |
@@ -9,6 +10,7 @@
 | last_visited  | varchar  |
 
 ## `Servers`
+| Data field | Data type |
 | Id  | int  |
 |---|---|
 | server_name  | varchar  |
