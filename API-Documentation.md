@@ -31,15 +31,15 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Messages
 * A logged in user that belongs to a server can view all messages, create new messages, and edit or delete messages they have created.
-  * `GET api/channels/:id/messages`
-  * `POST api/channels/:id/messages`
-  * `PUT api/messages/:id`
-  * `DELETE api/messages/:id`
+  * `GET /api/channels/:id/messages`
+  * `POST /api/channels/:id/messages`
+  * `PUT /api/messages/:id`
+  * `DELETE /api/messages/:id`
 
 
 ## Direct Messages
 * A logged in user can view all direct messages, create new direct messages, and edit or delete direct messages they have created.
-  * `GET api/conversation/:id/direct_messages`
-  * `POST api/conversation/:id/direct_messages`
-  * `PUT api/direct_messages/:id`
-  * `DELETE api/direct_messages/:id`
+  * `GET /api/conversation/:id/direct_messages`
+  * `POST /api/conversation/:id/direct_messages`
+  * `PUT /api/direct_messages/:id`
+  * `DELETE /api/direct_messages/:id`
