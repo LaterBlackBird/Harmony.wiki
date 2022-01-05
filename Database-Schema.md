@@ -2,7 +2,7 @@
 
 ## `Users`
 | Id | int |
-|---|---|
+|---   |---   |
 | full_name | varchar |
 |  email | email  |
 | username  | varchar  |
