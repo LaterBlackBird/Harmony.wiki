@@ -12,9 +12,10 @@
 ## `Servers`
 | Data field | Data type |
 | Id  | int  |
-|---|---|
 | server_name  | varchar  |
 | server_image  | varchar  |
+|---|---|
+
 
 
 ## `Channels`
