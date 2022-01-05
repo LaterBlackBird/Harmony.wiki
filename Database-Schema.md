@@ -1,8 +1,9 @@
 # Database Schema
 
 ## `Users`
-| Id | int |
+|||
 |---   |---   |
+| id | int |
 | full_name | varchar |
 |  email | email  |
 | username  | varchar  |
