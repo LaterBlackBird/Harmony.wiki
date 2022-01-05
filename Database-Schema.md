@@ -14,21 +14,24 @@
 | Data field | Data type | Details |
 |---	|---	|---    |
 | id | int | not null, primary key |
-| server_name  | varchar  | |
-| server_image  | varchar  | not null
+| server_name  | varchar  | not null |
+| server_image  | varchar  |  |
 
 ## `Servers Members`
 | Data field  	|  Data type 	|  Details	|
 |---	|---	|---	|
 |userId   	|  int 	|   not null, primary key	|
 |  serverId 	|  int 	|   not null, primary key	|
+* userId references Users id
+* serverId references Servers id
 
 ## `Servers Admin`
 | Data field  	|  Data type 	|  Details	|
 |---	|---	|---	|
 |userId   	|  int 	|   not null, primary key	|
 |  serverId 	|  int 	|   not null, primary key	|
-
+* userId references Users id
+* serverId references Servers id
 
 ## `Channels`
 
