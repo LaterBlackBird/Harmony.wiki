@@ -22,16 +22,11 @@
 |---	|---	|---	|
 |userId   	|  int 	|   not null, primary key	|
 |  serverId 	|  int 	|   not null, primary key	|
+|  admin 	|  boolean 	|   not null, default(False)	|
 * userId references Users id
 * serverId references Servers id
 
-## `Servers Admin`
-| Data field  	|  Data type 	|  Details	|
-|---	|---	|---	|
-|userId   	|  int 	|   not null, primary key	|
-|  serverId 	|  int 	|   not null, primary key	|
-* userId references Users id
-* serverId references Servers id
+
 
 ## `Channels`
 | Data field  	|  Data type 	|  Details	|
